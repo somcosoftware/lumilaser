@@ -1,0 +1,662 @@
+{
+  "generated_at": "2026-12-07T14:35:45+01:00",
+  "pytest_version": "9.1.1",
+  "testudos_version": "0.1.0",
+  "timezone": "UTC+01:00",
+  "started_at": "2026-12-07T14:35:18+01:00",
+  "finished_at": "2026-12-07T14:35:45+01:00",
+  "schema_version": 3,
+  "summary": {
+    "total": 15,
+    "passed": 15,
+    "failed": 0,
+    "skipped": 0,
+    "error": 0,
+    "duration_s": 21.517421496009774
+  },
+  "tests": [
+    {
+      "nodeid": "tests/test_body_parts.py::test_body_part_opens_muscle_selection[head]",
+      "file": "tests/test_body_parts.py",
+      "name": "test_body_part_opens_muscle_selection[head]",
+      "outcome": "passed",
+      "duration_s": 4.873667006002506,
+      "timestamp": "2026-12-07T14:35:23+01:00",
+      "markers": {
+        "tc_req_id": [
+          {
+            "args": [
+              "SRS-003"
+            ],
+            "kwargs": {}
+          }
+        ],
+        "tc_desc": [
+          {
+            "args": [
+              "Open a pre-defined protocol and click inside one body-part region of the 3D model (the test name shows which). Muscle selection opens for that body part: the prompt reads \"Select <body part> muscle\", its muscles are listed and the body-part areas are hidden."
+            ],
+            "kwargs": {}
+          }
+        ]
+      },
+      "message": null,
+      "phase": null,
+      "screenshots": [
+        {
+          "app_id": "LumiLaser",
+          "path": "assets/tests_test_body_parts.py__test_body_part_opens_muscle_selection[head]__LumiLaser.png"
+        }
+      ],
+      "warnings": [],
+      "profiles": [
+        {
+          "name": "LumiLaser",
+          "executable": "../install/bin/MasterModule",
+          "arguments": "-w"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/test_body_parts.py::test_body_part_opens_muscle_selection[chest]",
+      "file": "tests/test_body_parts.py",
+      "name": "test_body_part_opens_muscle_selection[chest]",
+      "outcome": "passed",
+      "duration_s": 1.1274847270033206,
+      "timestamp": "2026-12-07T14:35:25+01:00",
+      "markers": {
+        "tc_req_id": [
+          {
+            "args": [
+              "SRS-003"
+            ],
+            "kwargs": {}
+          }
+        ],
+        "tc_desc": [
+          {
+            "args": [
+              "Open a pre-defined protocol and click inside one body-part region of the 3D model (the test name shows which). Muscle selection opens for that body part: the prompt reads \"Select <body part> muscle\", its muscles are listed and the body-part areas are hidden."
+            ],
+            "kwargs": {}
+          }
+        ]
+      },
+      "message": null,
+      "phase": null,
+      "screenshots": [
+        {
+          "app_id": "LumiLaser",
+          "path": "assets/tests_test_body_parts.py__test_body_part_opens_muscle_selection[chest]__LumiLaser.png"
+        }
+      ],
+      "warnings": [],
+      "profiles": [
+        {
+          "name": "LumiLaser",
+          "executable": "../install/bin/MasterModule",
+          "arguments": "-w"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/test_body_parts.py::test_body_part_opens_muscle_selection[leftArm]",
+      "file": "tests/test_body_parts.py",
+      "name": "test_body_part_opens_muscle_selection[leftArm]",
+      "outcome": "passed",
+      "duration_s": 1.0483518299988646,
+      "timestamp": "2026-12-07T14:35:26+01:00",
+      "markers": {
+        "tc_req_id": [
+          {
+            "args": [
+              "SRS-003"
+            ],
+            "kwargs": {}
+          }
+        ],
+        "tc_desc": [
+          {
+            "args": [
+              "Open a pre-defined protocol and click inside one body-part region of the 3D model (the test name shows which). Muscle selection opens for that body part: the prompt reads \"Select <body part> muscle\", its muscles are listed and the body-part areas are hidden."
+            ],
+            "kwargs": {}
+          }
+        ]
+      },
+      "message": null,
+      "phase": null,
+      "screenshots": [
+        {
+          "app_id": "LumiLaser",
+          "path": "assets/tests_test_body_parts.py__test_body_part_opens_muscle_selection[leftArm]__LumiLaser.png"
+        }
+      ],
+      "warnings": [],
+      "profiles": [
+        {
+          "name": "LumiLaser",
+          "executable": "../install/bin/MasterModule",
+          "arguments": "-w"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/test_body_parts.py::test_body_part_opens_muscle_selection[rightArm]",
+      "file": "tests/test_body_parts.py",
+      "name": "test_body_part_opens_muscle_selection[rightArm]",
+      "outcome": "passed",
+      "duration_s": 1.1110691030007729,
+      "timestamp": "2026-12-07T14:35:28+01:00",
+      "markers": {
+        "tc_req_id": [
+          {
+            "args": [
+              "SRS-003"
+            ],
+            "kwargs": {}
+          }
+        ],
+        "tc_desc": [
+          {
+            "args": [
+              "Open a pre-defined protocol and click inside one body-part region of the 3D model (the test name shows which). Muscle selection opens for that body part: the prompt reads \"Select <body part> muscle\", its muscles are listed and the body-part areas are hidden."
+            ],
+            "kwargs": {}
+          }
+        ]
+      },
+      "message": null,
+      "phase": null,
+      "screenshots": [
+        {
+          "app_id": "LumiLaser",
+          "path": "assets/tests_test_body_parts.py__test_body_part_opens_muscle_selection[rightArm]__LumiLaser.png"
+        }
+      ],
+      "warnings": [],
+      "profiles": [
+        {
+          "name": "LumiLaser",
+          "executable": "../install/bin/MasterModule",
+          "arguments": "-w"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/test_body_parts.py::test_body_part_opens_muscle_selection[leftHip]",
+      "file": "tests/test_body_parts.py",
+      "name": "test_body_part_opens_muscle_selection[leftHip]",
+      "outcome": "passed",
+      "duration_s": 1.041377805002412,
+      "timestamp": "2026-12-07T14:35:29+01:00",
+      "markers": {
+        "tc_req_id": [
+          {
+            "args": [
+              "SRS-003"
+            ],
+            "kwargs": {}
+          }
+        ],
+        "tc_desc": [
+          {
+            "args": [
+              "Open a pre-defined protocol and click inside one body-part region of the 3D model (the test name shows which). Muscle selection opens for that body part: the prompt reads \"Select <body part> muscle\", its muscles are listed and the body-part areas are hidden."
+            ],
+            "kwargs": {}
+          }
+        ]
+      },
+      "message": null,
+      "phase": null,
+      "screenshots": [
+        {
+          "app_id": "LumiLaser",
+          "path": "assets/tests_test_body_parts.py__test_body_part_opens_muscle_selection[leftHip]__LumiLaser.png"
+        }
+      ],
+      "warnings": [],
+      "profiles": [
+        {
+          "name": "LumiLaser",
+          "executable": "../install/bin/MasterModule",
+          "arguments": "-w"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/test_body_parts.py::test_body_part_opens_muscle_selection[rightHip]",
+      "file": "tests/test_body_parts.py",
+      "name": "test_body_part_opens_muscle_selection[rightHip]",
+      "outcome": "passed",
+      "duration_s": 1.0517937289987458,
+      "timestamp": "2026-12-07T14:35:31+01:00",
+      "markers": {
+        "tc_req_id": [
+          {
+            "args": [
+              "SRS-003"
+            ],
+            "kwargs": {}
+          }
+        ],
+        "tc_desc": [
+          {
+            "args": [
+              "Open a pre-defined protocol and click inside one body-part region of the 3D model (the test name shows which). Muscle selection opens for that body part: the prompt reads \"Select <body part> muscle\", its muscles are listed and the body-part areas are hidden."
+            ],
+            "kwargs": {}
+          }
+        ]
+      },
+      "message": null,
+      "phase": null,
+      "screenshots": [
+        {
+          "app_id": "LumiLaser",
+          "path": "assets/tests_test_body_parts.py__test_body_part_opens_muscle_selection[rightHip]__LumiLaser.png"
+        }
+      ],
+      "warnings": [],
+      "profiles": [
+        {
+          "name": "LumiLaser",
+          "executable": "../install/bin/MasterModule",
+          "arguments": "-w"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/test_body_parts.py::test_body_part_opens_muscle_selection[leftCalf]",
+      "file": "tests/test_body_parts.py",
+      "name": "test_body_part_opens_muscle_selection[leftCalf]",
+      "outcome": "passed",
+      "duration_s": 1.067624766001245,
+      "timestamp": "2026-12-07T14:35:32+01:00",
+      "markers": {
+        "tc_req_id": [
+          {
+            "args": [
+              "SRS-003"
+            ],
+            "kwargs": {}
+          }
+        ],
+        "tc_desc": [
+          {
+            "args": [
+              "Open a pre-defined protocol and click inside one body-part region of the 3D model (the test name shows which). Muscle selection opens for that body part: the prompt reads \"Select <body part> muscle\", its muscles are listed and the body-part areas are hidden."
+            ],
+            "kwargs": {}
+          }
+        ]
+      },
+      "message": null,
+      "phase": null,
+      "screenshots": [
+        {
+          "app_id": "LumiLaser",
+          "path": "assets/tests_test_body_parts.py__test_body_part_opens_muscle_selection[leftCalf]__LumiLaser.png"
+        }
+      ],
+      "warnings": [],
+      "profiles": [
+        {
+          "name": "LumiLaser",
+          "executable": "../install/bin/MasterModule",
+          "arguments": "-w"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/test_body_parts.py::test_body_part_opens_muscle_selection[rightCalf]",
+      "file": "tests/test_body_parts.py",
+      "name": "test_body_part_opens_muscle_selection[rightCalf]",
+      "outcome": "passed",
+      "duration_s": 0.954440508998232,
+      "timestamp": "2026-12-07T14:35:33+01:00",
+      "markers": {
+        "tc_req_id": [
+          {
+            "args": [
+              "SRS-003"
+            ],
+            "kwargs": {}
+          }
+        ],
+        "tc_desc": [
+          {
+            "args": [
+              "Open a pre-defined protocol and click inside one body-part region of the 3D model (the test name shows which). Muscle selection opens for that body part: the prompt reads \"Select <body part> muscle\", its muscles are listed and the body-part areas are hidden."
+            ],
+            "kwargs": {}
+          }
+        ]
+      },
+      "message": null,
+      "phase": null,
+      "screenshots": [
+        {
+          "app_id": "LumiLaser",
+          "path": "assets/tests_test_body_parts.py__test_body_part_opens_muscle_selection[rightCalf]__LumiLaser.png"
+        }
+      ],
+      "warnings": [],
+      "profiles": [
+        {
+          "name": "LumiLaser",
+          "executable": "../install/bin/MasterModule",
+          "arguments": "-w"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/test_navigation.py::test_side_menu_opens_history",
+      "file": "tests/test_navigation.py",
+      "name": "test_side_menu_opens_history",
+      "outcome": "passed",
+      "duration_s": 0.8787786860048072,
+      "timestamp": "2026-12-07T14:35:35+01:00",
+      "markers": {
+        "tc_req_id": [
+          {
+            "args": [
+              "SRS-002"
+            ],
+            "kwargs": {}
+          }
+        ],
+        "tc_desc": [
+          {
+            "args": [
+              "On the home screen, press \"Procedures Records\". The Treatment history opens and shows \"No medical records\". The back arrow returns to the home screen."
+            ],
+            "kwargs": {}
+          }
+        ]
+      },
+      "message": null,
+      "phase": null,
+      "screenshots": [
+        {
+          "app_id": "LumiLaser",
+          "path": "assets/tests_test_navigation.py__test_side_menu_opens_history__LumiLaser.png"
+        }
+      ],
+      "warnings": [],
+      "profiles": [
+        {
+          "name": "LumiLaser",
+          "executable": "../install/bin/MasterModule",
+          "arguments": "-w"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/test_navigation.py::test_side_menu_opens_procedure_views",
+      "file": "tests/test_navigation.py",
+      "name": "test_side_menu_opens_procedure_views",
+      "outcome": "passed",
+      "duration_s": 0.9170285320033145,
+      "timestamp": "2026-12-07T14:35:36+01:00",
+      "markers": {
+        "tc_req_id": [
+          {
+            "args": [
+              "SRS-002"
+            ],
+            "kwargs": {}
+          }
+        ],
+        "tc_desc": [
+          {
+            "args": [
+              "Press \"Procedures\", then \"Pre-defined protocols\": the protocol list opens and the button is highlighted. Press \"Custom procedure\": the parameters screen opens and that button is highlighted. The side-menu back arrow returns to the home screen."
+            ],
+            "kwargs": {}
+          }
+        ]
+      },
+      "message": null,
+      "phase": null,
+      "screenshots": [
+        {
+          "app_id": "LumiLaser",
+          "path": "assets/tests_test_navigation.py__test_side_menu_opens_procedure_views__LumiLaser.png"
+        }
+      ],
+      "warnings": [],
+      "profiles": [
+        {
+          "name": "LumiLaser",
+          "executable": "../install/bin/MasterModule",
+          "arguments": "-w"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/test_navigation.py::test_protocol_leads_to_body_part_selection",
+      "file": "tests/test_navigation.py",
+      "name": "test_protocol_leads_to_body_part_selection",
+      "outcome": "passed",
+      "duration_s": 0.7658475139942311,
+      "timestamp": "2026-12-07T14:35:37+01:00",
+      "markers": {
+        "tc_req_id": [
+          {
+            "args": [
+              "SRS-002"
+            ],
+            "kwargs": {}
+          }
+        ],
+        "tc_desc": [
+          {
+            "args": [
+              "Open the first pre-defined protocol. Body-part selection opens with the clickable body-part areas. The back arrow returns to the home screen and hides the areas."
+            ],
+            "kwargs": {}
+          }
+        ]
+      },
+      "message": null,
+      "phase": null,
+      "screenshots": [
+        {
+          "app_id": "LumiLaser",
+          "path": "assets/tests_test_navigation.py__test_protocol_leads_to_body_part_selection__LumiLaser.png"
+        }
+      ],
+      "warnings": [],
+      "profiles": [
+        {
+          "name": "LumiLaser",
+          "executable": "../install/bin/MasterModule",
+          "arguments": "-w"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/test_parameters.py::test_slider_values_shown_on_treatment_screen",
+      "file": "tests/test_parameters.py",
+      "name": "test_slider_values_shown_on_treatment_screen",
+      "outcome": "passed",
+      "duration_s": 1.6383828800026095,
+      "timestamp": "2026-12-07T14:35:39+01:00",
+      "markers": {
+        "tc_req_id": [
+          {
+            "args": [
+              "SRS-007"
+            ],
+            "kwargs": {}
+          }
+        ],
+        "tc_desc": [
+          {
+            "args": [
+              "Open the parameters for the chest and set the sliders to time 1:15, power 2.5 W/cm^2, duty cycle 40 % and fluence 12 J/cm^2. Press \"Start procedure\": the procedure screen shows exactly these four values. The Treatment is then stopped with \"Stop\"."
+            ],
+            "kwargs": {}
+          }
+        ]
+      },
+      "message": null,
+      "phase": null,
+      "screenshots": [
+        {
+          "app_id": "LumiLaser",
+          "path": "assets/tests_test_parameters.py__test_slider_values_shown_on_treatment_screen__LumiLaser.png"
+        }
+      ],
+      "warnings": [],
+      "profiles": [
+        {
+          "name": "LumiLaser",
+          "executable": "../install/bin/MasterModule",
+          "arguments": "-w"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/test_smoke.py::test_app_starts_on_home_screen",
+      "file": "tests/test_smoke.py",
+      "name": "test_app_starts_on_home_screen",
+      "outcome": "passed",
+      "duration_s": 0.8002770339990093,
+      "timestamp": "2026-12-07T14:35:40+01:00",
+      "markers": {
+        "tc_req_id": [
+          {
+            "args": [
+              "SRS-001"
+            ],
+            "kwargs": {}
+          }
+        ],
+        "tc_desc": [
+          {
+            "args": [
+              "Start LumiLaser. The home screen is shown, with \"Procedures\" and \"Procedures Records\" (the Treatment history), and no Treatment is running."
+            ],
+            "kwargs": {}
+          }
+        ]
+      },
+      "message": null,
+      "phase": null,
+      "screenshots": [
+        {
+          "app_id": "LumiLaser",
+          "path": "assets/tests_test_smoke.py__test_app_starts_on_home_screen__LumiLaser.png"
+        }
+      ],
+      "warnings": [],
+      "profiles": [
+        {
+          "name": "LumiLaser",
+          "executable": "../install/bin/MasterModule",
+          "arguments": "-w"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/test_treatment.py::test_finish_now_records_completed_treatment",
+      "file": "tests/test_treatment.py",
+      "name": "test_finish_now_records_completed_treatment",
+      "outcome": "passed",
+      "duration_s": 2.7193903749976016,
+      "timestamp": "2026-12-07T14:35:43+01:00",
+      "markers": {
+        "tc_req_id": [
+          {
+            "args": [
+              "SRS-005"
+            ],
+            "kwargs": {}
+          },
+          {
+            "args": [
+              "SRS-004"
+            ],
+            "kwargs": {}
+          }
+        ],
+        "tc_desc": [
+          {
+            "args": [
+              "Start a Treatment on the chest and press \"Finish now\". The dial runs to the end and shows \"Done!\". After \"Reset\", the Treatment history shows one Completed Treatment: the protocol name, without a \"Stopped\" mark."
+            ],
+            "kwargs": {}
+          }
+        ]
+      },
+      "message": null,
+      "phase": null,
+      "screenshots": [
+        {
+          "app_id": "LumiLaser",
+          "path": "assets/tests_test_treatment.py__test_finish_now_records_completed_treatment__LumiLaser.png"
+        }
+      ],
+      "warnings": [],
+      "profiles": [
+        {
+          "name": "LumiLaser",
+          "executable": "../install/bin/MasterModule",
+          "arguments": "-w"
+        }
+      ]
+    },
+    {
+      "nodeid": "tests/test_treatment.py::test_stop_records_stopped_treatment",
+      "file": "tests/test_treatment.py",
+      "name": "test_stop_records_stopped_treatment",
+      "outcome": "passed",
+      "duration_s": 1.521907000002102,
+      "timestamp": "2026-12-07T14:35:45+01:00",
+      "markers": {
+        "tc_req_id": [
+          {
+            "args": [
+              "SRS-006"
+            ],
+            "kwargs": {}
+          },
+          {
+            "args": [
+              "SRS-004"
+            ],
+            "kwargs": {}
+          }
+        ],
+        "tc_desc": [
+          {
+            "args": [
+              "Start a Treatment on the chest and press \"Stop\". The dial shows \"Stopped\" and does not reach the end. After \"Reset\", the Treatment history shows one Treatment marked \"Stopped\"."
+            ],
+            "kwargs": {}
+          }
+        ]
+      },
+      "message": null,
+      "phase": null,
+      "screenshots": [
+        {
+          "app_id": "LumiLaser",
+          "path": "assets/tests_test_treatment.py__test_stop_records_stopped_treatment__LumiLaser.png"
+        }
+      ],
+      "warnings": [],
+      "profiles": [
+        {
+          "name": "LumiLaser",
+          "executable": "../install/bin/MasterModule",
+          "arguments": "-w"
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

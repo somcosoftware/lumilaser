@@ -1,0 +1,34 @@
+<RCC>
+    <qresource prefix="/">
+        <file>icons/3d.svg</file>
+        <file>icons/LogoSS.svg</file>
+        <file>icons/LumilaserLogo.svg</file>
+        <file>icons/Molecule.svg</file>
+        <file>icons/Settings.svg</file>
+        <file>fonts/Poppins-Medium.ttf</file>
+        <file>icons/ManBackCalves.svg</file>
+        <file>icons/CustomProcedure.svg</file>
+        <file>fonts/Poppins-Regular.ttf</file>
+        <file>icons/ArrowLeft.svg</file>
+        <file>icons/GlowingManBack.svg</file>
+        <file>icons/GlowingCustomProcedure.svg</file>
+        <file>icons/Help.svg</file>
+        <file>icons/PainReliefPulse.png</file>
+        <file>icons/DeepTissueRevive.png</file>
+        <file>icons/JointCareTherapy.png</file>
+        <file>icons/MuscleRecoveryBoost.png</file>
+        <file>icons/PostSurgeryHeal.png</file>
+        <file>icons/TensionReleaseMode.png</file>
+        <file>icons/AdjustmentsIcon.svg</file>
+        <file>icons/NewReset.svg</file>
+        <file>icons/Play.svg</file>
+        <file>icons/TimeDial.svg</file>
+        <file>fonts/Poppins-ExtraBold.ttf</file>
+        <file>fonts/Poppins-Light.ttf</file>
+        <file>icons/Finish.svg</file>
+        <file>icons/NewStop.svg</file>
+        <file>icons/CheckCircle.svg</file>
+        <file>background/Background.png</file>
+        <file>icons/SomcosoftwareFullLogo.svg</file>
+    </qresource>
+</RCC>

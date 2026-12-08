@@ -1,0 +1,23 @@
+{
+    "projectName": "LumiLaser",
+    "applications": {
+        "LumiLaser": {
+            "attachMode": "engine",
+            "arguments": "-w",
+            "autPath": "../install/bin/MasterModule",
+            "port": 4400,
+            "startupTimeout": 30,
+            "uiBackend": "qml",
+            "workdirPath": "../install/bin"
+        }
+    },
+    "currentAutName": "LumiLaser",
+    "enginePort": 4322,
+    "report": {
+        "title": "LumiLaser UI tests",
+        "companyName": "Somco Software",
+        "logoPath": null,
+        "includeScreenshots": true,
+        "includeReviewPage": false
+    }
+}
